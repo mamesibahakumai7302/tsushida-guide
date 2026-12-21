@@ -555,6 +555,195 @@
     100%{transform:translate3d(10px,360px,0);opacity:0}
   }
 
+  /* ===== 新春初売り（1月・テキスト案内） ===== */
+  .hatsuri{
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    background:linear-gradient(180deg,var(--gold-pale) 0%,#FBFDF6 55%,var(--pale) 100%);
+    padding:22px 20px 20px;
+    margin-bottom:26px;
+    box-shadow:var(--shadow-card);
+  }
+  .hatsuri-eyebrow{
+    margin:0 0 4px;
+    font-size:15px;
+    font-weight:700;
+    letter-spacing:.18em;
+    line-height:1.5;
+    color:var(--gold);
+    text-align:center;
+  }
+  .hatsuri-title{
+    margin:0;
+    font-size:27px;
+    font-weight:800;
+    line-height:1.45;
+    letter-spacing:.04em;
+    color:var(--pine-deep);
+    text-align:center;
+  }
+  .hatsuri-period{
+    display:block;
+    width:fit-content;
+    max-width:100%;
+    margin:12px auto 0;
+    padding:7px 22px;
+    border-radius:99px;
+    background:var(--pine);
+    color:#fff;
+    font-size:19px;
+    font-weight:800;
+    letter-spacing:.04em;
+    line-height:1.5;
+    text-align:center;
+  }
+  .hatsuri-notes{
+    list-style:none;
+    margin:14px 0 0;
+    padding:12px 16px;
+    background:rgba(255,255,255,.75);
+    border:1px solid var(--line-soft);
+    border-radius:var(--radius-sm);
+    font-size:16px;
+    font-weight:700;
+    line-height:1.7;
+    color:var(--ink-2);
+    text-align:center;
+  }
+  .hatsuri-notes li + li{margin-top:2px}
+  .hatsuri-notes strong{color:var(--green-dark)}
+  .hatsuri-card{
+    margin-top:16px;
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:var(--radius-sm);
+    padding:16px 18px 18px;
+  }
+  .hatsuri-card-title{
+    margin:0;
+    font-size:20px;
+    font-weight:800;
+    line-height:1.55;
+    letter-spacing:.02em;
+    color:var(--green-deep);
+    text-align:center;
+  }
+  .hatsuri-card-lead{
+    margin:6px 0 0;
+    font-size:16px;
+    font-weight:700;
+    line-height:1.7;
+    color:var(--ink-2);
+    text-align:center;
+  }
+  .hatsuri-card-lead strong{color:var(--line-green-deep)}
+  .prize-list{
+    list-style:none;
+    margin:14px 0 0;
+    padding:0;
+  }
+  .prize-list li{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    padding:12px 2px;
+    font-size:17px;
+    font-weight:700;
+    line-height:1.65;
+    color:var(--ink);
+  }
+  .prize-list li + li{border-top:1px solid var(--line-soft)}
+  .prize-rank{
+    flex:0 0 auto;
+    width:38px;
+    height:38px;
+    margin-top:1px;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    font-size:17px;
+    font-weight:800;
+    line-height:1;
+    color:#fff;
+    background:var(--green-btn);
+  }
+  .prize-rank-matsu{background:linear-gradient(180deg,var(--gold-bright),var(--gold));color:#3A2A05}
+  .prize-rank-take{background:var(--pine)}
+  .prize-rank-ume{background:var(--green-mid)}
+  .prize-name{flex:1 1 auto;min-width:0}
+  .prize-name small{
+    display:block;
+    font-size:15px;
+    font-weight:600;
+    line-height:1.6;
+    color:var(--muted);
+  }
+  .prize-count{
+    flex:0 0 auto;
+    margin-top:4px;
+    padding:2px 12px;
+    border-radius:99px;
+    background:var(--pale-2);
+    color:var(--green-deep);
+    font-size:16px;
+    font-weight:800;
+    line-height:1.6;
+    white-space:nowrap;
+  }
+  .prize-plus{
+    margin:12px 0 0;
+    padding:11px 14px;
+    border-radius:var(--radius-sm);
+    background:var(--gold-pale);
+    border:1px dashed var(--gold-bright);
+    font-size:16px;
+    font-weight:700;
+    line-height:1.7;
+    color:var(--ink-2);
+    text-align:center;
+  }
+  .prize-plus strong{color:var(--green-deep)}
+  .hatsuri-offers{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:12px;
+    margin-top:16px;
+  }
+  .hatsuri-offer{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:var(--radius-sm);
+    padding:15px 18px;
+    text-align:center;
+  }
+  .hatsuri-offer-title{
+    margin:0;
+    font-size:19px;
+    font-weight:800;
+    line-height:1.6;
+    color:var(--green-deep);
+  }
+  .hatsuri-offer-title .off{
+    color:var(--gold);
+    font-size:23px;
+    letter-spacing:.02em;
+  }
+  .hatsuri-offer-text{
+    margin:4px 0 0;
+    font-size:16px;
+    font-weight:600;
+    line-height:1.7;
+    color:var(--ink-2);
+  }
+  .hatsuri-foot{
+    margin:14px 0 0;
+    font-size:15px;
+    font-weight:600;
+    line-height:1.7;
+    color:var(--muted);
+    text-align:center;
+  }
+
   /* ===== スライドショー：店舗写真 ===== */
   .slideshow{
     margin-bottom:30px;
@@ -717,6 +906,12 @@
     .myhonda-links{font-size:14px}
     .season-title{font-size:22px}
     .season{padding:18px 14px 20px}
+    .hatsuri{padding:18px 14px 16px}
+    .hatsuri-title{font-size:24px}
+    .hatsuri-period{font-size:17px;padding:6px 16px}
+    .hatsuri-card{padding:14px 14px 16px}
+    .prize-list li{font-size:16px;gap:10px}
+    .prize-rank{width:34px;height:34px;font-size:15px}
     .slideshow-heading{flex-wrap:wrap;row-gap:2px}
   }
   @media (prefers-reduced-motion: reduce){
@@ -910,6 +1105,54 @@
       <h2 class="season-title"><span class="nb">あけまして</span><span class="nb">おめでとうございます</span></h2>
       <p class="season-period">本年もよろしくお願いいたします</p>
       <p class="season-text"><span class="nb">旧年中はご愛顧いただき</span><span class="nb">ありがとうございました</span><br /><span class="nb">新しい一年も、津志田店を</span><span class="nb">よろしくお願いいたします</span></p>
+    </section>
+
+    <!-- 新春初売り：チラシ画像は使わずテキストでご案内 -->
+    <section class="hatsuri" aria-labelledby="hatsuriTitle">
+      <p class="hatsuri-eyebrow">NEW YEAR SALE</p>
+      <h2 class="hatsuri-title" id="hatsuriTitle">新春初売り</h2>
+      <p class="hatsuri-period"><span class="nb">1月7日（木）〜</span><span class="nb">1月17日（日）</span></p>
+      <ul class="hatsuri-notes">
+        <li>期間中、休店日を除きます</li>
+        <li><strong>1月7日（木）は午前10時</strong>より営業開始</li>
+        <li>年末年始休業：<span class="nb">12月28日〜1月6日</span></li>
+      </ul>
+
+      <div class="hatsuri-card">
+        <h3 class="hatsuri-card-title"><span class="nb">ご来場</span><span class="nb">新春大抽選会</span></h3>
+        <p class="hatsuri-card-lead"><strong>LINE友だち追加</strong>でお申し込みいただけます</p>
+        <ul class="prize-list">
+          <li>
+            <span class="prize-rank prize-rank-matsu" aria-hidden="true">松</span>
+            <span class="prize-name">松コース<small><span class="nb">マツケンサンバ</span><span class="nb">コンサート2027</span><br /><span class="nb">2月5日・仙台</span> <span class="nb">SS席</span></small></span>
+            <span class="prize-count">20本</span>
+          </li>
+          <li>
+            <span class="prize-rank prize-rank-take" aria-hidden="true">竹</span>
+            <span class="prize-name">竹コース<small>Nintendo Switch 2</small></span>
+            <span class="prize-count">6本</span>
+          </li>
+          <li>
+            <span class="prize-rank prize-rank-ume" aria-hidden="true">梅</span>
+            <span class="prize-name">梅コース<small><span class="nb">ボイルズワイガニ姿</span> <span class="nb">600g</span></small></span>
+            <span class="prize-count">30本</span>
+          </li>
+        </ul>
+        <p class="prize-plus">さらに<strong>100名様</strong>に<br /><span class="nb">MEDE鯛鯛最中</span><span class="nb">味噌汁</span>をプレゼント</p>
+      </div>
+
+      <div class="hatsuri-offers">
+        <div class="hatsuri-offer">
+          <p class="hatsuri-offer-title"><span class="nb">バッテリー無料点検</span><br /><span class="nb">用品</span> <span class="off nb">27%OFF</span></p>
+          <p class="hatsuri-offer-text">冬のバッテリー点検は無料です</p>
+        </div>
+        <div class="hatsuri-offer">
+          <p class="hatsuri-offer-title"><span class="nb">ご成約特典</span><br /><span class="nb">カタログギフト</span></p>
+          <p class="hatsuri-offer-text"><strong>1月11日まで</strong>のご成約が対象です</p>
+        </div>
+      </div>
+
+      <p class="hatsuri-foot">詳しくはスタッフにお声がけください</p>
     </section>
 
     <!-- スライドショー：ボタンより下に配置 -->
