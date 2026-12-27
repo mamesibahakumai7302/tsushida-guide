@@ -958,9 +958,50 @@
   .entry-steps{margin:10px 0 0;padding:10px 14px;background:var(--pale);border-radius:var(--radius-sm);
     font-size:16px;font-weight:700;line-height:1.7;color:var(--ink-2);text-align:center;text-wrap:balance}
   .entry-steps strong{color:var(--line-green-deep)}
+
+  /* ===== 雪の演出（控えめ・タップを邪魔しない） ===== */
+  .page-snow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:5}
+  .page-snow i{position:absolute;top:-12px;border-radius:50%;
+    background:#8FB4D8;box-shadow:0 0 5px rgba(100,145,195,.6);
+    opacity:0;animation:page-snowfall linear infinite;will-change:transform}
+  .page-snow i:nth-child(1){left:95.6%;width:7px;height:7px;--sway:-7px;animation-duration:24.6s;animation-delay:-1.7s}
+  .page-snow i:nth-child(2){left:12.6%;width:4px;height:4px;--sway:-14px;animation-duration:23.4s;animation-delay:-9.6s}
+  .page-snow i:nth-child(3){left:65.1%;width:7px;height:7px;--sway:-10px;animation-duration:24.9s;animation-delay:-10.0s}
+  .page-snow i:nth-child(4){left:60.7%;width:5px;height:5px;--sway:14px;animation-duration:23.8s;animation-delay:-2.7s}
+  .page-snow i:nth-child(5){left:20.2%;width:5px;height:5px;--sway:-14px;animation-duration:23.2s;animation-delay:-10.6s}
+  .page-snow i:nth-child(6){left:48.1%;width:4px;height:4px;--sway:-14px;animation-duration:19.8s;animation-delay:-6.9s}
+  .page-snow i:nth-child(7){left:69.9%;width:5px;height:5px;--sway:10px;animation-duration:20.7s;animation-delay:-20.1s}
+  .page-snow i:nth-child(8){left:14.1%;width:5px;height:5px;--sway:10px;animation-duration:18.1s;animation-delay:-13.6s}
+  .page-snow i:nth-child(9){left:59.4%;width:5px;height:5px;--sway:-10px;animation-duration:25.0s;animation-delay:-2.3s}
+  .page-snow i:nth-child(10){left:4.2%;width:6px;height:6px;--sway:-7px;animation-duration:16.2s;animation-delay:-15.1s}
+  .page-snow i:nth-child(11){left:39.8%;width:4px;height:4px;--sway:-7px;animation-duration:25.7s;animation-delay:-11.9s}
+  .page-snow i:nth-child(12){left:63.5%;width:5px;height:5px;--sway:-10px;animation-duration:16.0s;animation-delay:-6.1s}
+  .page-snow i:nth-child(13){left:43.6%;width:4px;height:4px;--sway:-14px;animation-duration:20.8s;animation-delay:-16.3s}
+  .page-snow i:nth-child(14){left:79.2%;width:7px;height:7px;--sway:-7px;animation-duration:23.4s;animation-delay:-23.4s}
+  .page-snow i:nth-child(15){left:13.7%;width:7px;height:7px;--sway:7px;animation-duration:17.7s;animation-delay:-5.8s}
+  .page-snow i:nth-child(16){left:85.5%;width:4px;height:4px;--sway:-7px;animation-duration:19.8s;animation-delay:-13.8s}
+  .page-snow i:nth-child(17){left:77.4%;width:7px;height:7px;--sway:-10px;animation-duration:15.2s;animation-delay:-13.6s}
+  .page-snow i:nth-child(18){left:9.1%;width:4px;height:4px;--sway:7px;animation-duration:24.2s;animation-delay:-1.4s}
+  .page-snow i:nth-child(19){left:36.2%;width:7px;height:7px;--sway:-10px;animation-duration:14.6s;animation-delay:-7.7s}
+  .page-snow i:nth-child(20){left:81.4%;width:4px;height:4px;--sway:-14px;animation-duration:17.3s;animation-delay:-13.6s}
+  .page-snow i:nth-child(21){left:30.1%;width:6px;height:6px;--sway:-7px;animation-duration:14.1s;animation-delay:-2.0s}
+  .page-snow i:nth-child(22){left:31.9%;width:7px;height:7px;--sway:7px;animation-duration:22.8s;animation-delay:-2.7s}
+  .page-snow i:nth-child(23){left:88.5%;width:4px;height:4px;--sway:-7px;animation-duration:17.7s;animation-delay:-5.5s}
+  .page-snow i:nth-child(24){left:35.3%;width:4px;height:4px;--sway:-14px;animation-duration:24.5s;animation-delay:-17.4s}
+  @keyframes page-snowfall{
+    0%{transform:translate3d(0,-12px,0);opacity:0}
+    8%{opacity:.85}
+    50%{transform:translate3d(var(--sway,10px),52vh,0);opacity:.78}
+    92%{opacity:.6}
+    100%{transform:translate3d(0,104vh,0);opacity:0}
+  }
+  @media (prefers-reduced-motion: reduce){
+    .page-snow{display:none}
+  }
 </style>
 </head>
 <body>
+  <div class="page-snow" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="topbar" aria-hidden="true"></div>
 
   <!-- 季節の飾り：ガーランド（1月・松と金） -->
